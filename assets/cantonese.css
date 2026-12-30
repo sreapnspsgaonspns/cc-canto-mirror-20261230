@@ -1,0 +1,49 @@
+body {
+  padding-top: 50px;
+}
+.canto-header {
+  padding: 20px 15px;
+  text-align: center;
+}
+.search-box {
+  padding: 10px 15px;
+  text-align: center;
+}
+.max-input {
+	width: 100%;
+}
+.canto-footer {
+  padding: 20px 15px;
+}
+.result {
+	padding: 4px;
+}
+.resulthead {
+	margin-top: 5px;
+}
+.resultbody {
+	margin: 0px;
+}
+.defnlist {
+	padding-left: 20px;
+}
+.ctone-1 {
+	color: #00bcd4;
+}
+.ctone-2 {
+	color: #7cb342;
+}
+.ctone-3 {
+	color: #4e6cef;
+}
+.ctone-4 {
+	color: #c2185b;
+}
+.ctone-5 {
+	color: #056f00;
+}
+.ctone-6 {
+	color: #512da8;
+}
+
+

@@ -1,0 +1,125 @@
+{
+  "source_url": "https://cantonese.org/",
+  "also_mirrored": [
+    "https://cantonese.org/about.html",
+    "https://cantonese.org/download.html"
+  ],
+  "fetched_at_utc": "2026-12-30T04:38:50Z",
+  "mirror_repo": "sreapnspsgaonspns/cc-canto-mirror-20261230",
+  "notes": [
+    "Bootstrap/font-awesome/jquery/js-cookie/html5shiv/respond localized under assets/vendor/; fonts under assets/fonts/ (both CSS use ../fonts/).",
+    "cantonese.css and populatesearchoptions.js localized under assets/.",
+    "Site-internal links about.html/download.html/index.html rewritten relative for the github.io subpath (original href=\"/\" -> index.html).",
+    "Download-page zip files localized: cccanto-170202.zip, cccedict-canto-readings-150923.zip.",
+    "PHP forms cannot run on GitHub Pages: search form action -> https://cantonese.org/search.php (GET, navigates to original results); general feedback form + inline $.post -> https://cantonese.org/generalfeedback.php (cross-origin POST from Pages may be blocked by CORS, modal still closes as in original code).",
+    "External links (Pleco, App Store, Google Play, pleco.com/getandroid, cc-cedict.org, creativecommons.org, plecoforums.com, mailto:) preserved as in original.",
+    "html5shiv/respond: original oss.maxcdn.com URLs now return a 31-byte 'Hello World!!' placeholder (inert in modern browsers, inside IE conditional comments); replaced with live copies html5shiv 3.7.3 and Respond.js 1.4.2 from jsDelivr/npm, localized under assets/vendor/."
+  ],
+  "downloaded": [
+    [
+      "https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css",
+      "assets/vendor/bootstrap.min.css",
+      122540
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css",
+      "assets/vendor/font-awesome.min.css",
+      26711
+    ],
+    [
+      "https://code.jquery.com/jquery-1.11.3.min.js",
+      "assets/vendor/jquery-1.11.3.min.js",
+      95957
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js",
+      "assets/vendor/bootstrap.min.js",
+      36816
+    ],
+    [
+      "https://cdnjs.cloudflare.com/ajax/libs/js-cookie/2.2.1/js.cookie.min.js",
+      "assets/vendor/js.cookie.min.js",
+      1619
+    ],
+    [
+      "https://cdn.jsdelivr.net/npm/html5shiv@3.7.3/dist/html5shiv.min.js (original oss.maxcdn.com placeholder dead)",
+      "assets/vendor/html5shiv.min.js",
+      2734
+    ],
+    [
+      "https://cdn.jsdelivr.net/npm/respond.js@1.4.2/dest/respond.min.js (original oss.maxcdn.com placeholder dead)",
+      "assets/vendor/respond.min.js",
+      4596
+    ],
+    [
+      "https://cantonese.org/cantonese.css",
+      "assets/cantonese.css",
+      529
+    ],
+    [
+      "https://cantonese.org/populatesearchoptions.js",
+      "assets/populatesearchoptions.js",
+      2444
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/fonts/glyphicons-halflings-regular.eot",
+      "assets/fonts/glyphicons-halflings-regular.eot",
+      20127
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/fonts/glyphicons-halflings-regular.svg",
+      "assets/fonts/glyphicons-halflings-regular.svg",
+      108738
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/fonts/glyphicons-halflings-regular.ttf",
+      "assets/fonts/glyphicons-halflings-regular.ttf",
+      45404
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/fonts/glyphicons-halflings-regular.woff",
+      "assets/fonts/glyphicons-halflings-regular.woff",
+      23424
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/fonts/glyphicons-halflings-regular.woff2",
+      "assets/fonts/glyphicons-halflings-regular.woff2",
+      18028
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/fonts/fontawesome-webfont.eot",
+      "assets/fonts/fontawesome-webfont.eot",
+      68875
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/fonts/fontawesome-webfont.svg",
+      "assets/fonts/fontawesome-webfont.svg",
+      355981
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/fonts/fontawesome-webfont.ttf",
+      "assets/fonts/fontawesome-webfont.ttf",
+      138204
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/fonts/fontawesome-webfont.woff",
+      "assets/fonts/fontawesome-webfont.woff",
+      81284
+    ],
+    [
+      "https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/fonts/fontawesome-webfont.woff2",
+      "assets/fonts/fontawesome-webfont.woff2",
+      64464
+    ],
+    [
+      "https://cantonese.org/cccanto-170202.zip",
+      "cccanto-170202.zip",
+      1282537
+    ],
+    [
+      "https://cantonese.org/cccedict-canto-readings-150923.zip",
+      "cccedict-canto-readings-150923.zip",
+      1874027
+    ]
+  ]
+}
